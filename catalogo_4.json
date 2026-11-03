@@ -745,11 +745,11 @@
  },
  {
   "name": "Vietnam",
-  "price": 55,
+  "price": 60,
   "category": "Plantas",
   "imagen": "imagenes3/vietnam.png",
-  "stock": 0,
-  "available": false
+  "stock": 999,
+  "available": true
  },
  {
   "name": "Kit agua y peces saludable Lomas",
